@@ -1,0 +1,18 @@
+{
+  "api": 1,
+  "id": "mardo.supply-chain-routing-tsp",
+  "name": "Supply Chain Routing Studio",
+  "description": "Solve TSP, capacitated delivery routes and p-median facility locations in Markdown. Inspect costs and bounds and copy annotated route maps as SVG.",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": ["*.md", "*.markdown", "*.mdown", "*.txt"],
+  "permissions": ["clipboard"],
+  "commands": [
+    {"id": "routing.solve", "title": "Supply Chain · Solve and inspect routes"},
+    {"id": "routing.report", "title": "Supply Chain · Copy routing report"},
+    {"id": "routing.map", "title": "Supply Chain · Copy route map SVG"},
+    {"id": "routing.mst", "title": "Supply Chain · Copy route map SVG with spanning tree"}
+  ]
+}

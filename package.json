@@ -1,0 +1,11 @@
+{
+  "name": "mardo.supply-chain-routing-tsp",
+  "version": "0.9.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/run.mjs && node test/property.test.mjs && node test/edge-cases.test.mjs",
+    "verify": "node test/verify.mjs"
+  }
+}
